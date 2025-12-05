@@ -1,21 +1,35 @@
 {
     "name": "LaTeX Converter",
     "short_name": "LaTeXConv",
-    "description": "Convert math text to LaTeX",
+    "description": "Convert mathematical text to LaTeX format",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#ffffff",
+    "background_color": "#1976d2",
     "theme_color": "#1976d2",
+    "orientation": "portrait",
+    "scope": "/",
+    "lang": "en",
+    "categories": ["utilities", "productivity"],
     "icons": [
         {
             "src": "icon-192.png",
             "sizes": "192x192",
-            "type": "image/png"
+            "type": "image/png",
+            "purpose": "any maskable"
         },
         {
-            "src": "icon-512.png", 
-            "sizes": "512x512",
-            "type": "image/png"
+            "src": "icon-512.png",
+            "sizes": "512x512", 
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "https://via.placeholder.com/640x320/1976d2/ffffff?text=LaTeX+Converter",
+            "sizes": "640x320",
+            "type": "image/png",
+            "form_factor": "wide"
         }
     ]
 }

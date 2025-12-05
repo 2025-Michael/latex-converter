@@ -1,10 +1,12 @@
 // sw.js - Простой Service Worker
 const CACHE_NAME = 'latex-converter-v1';
 const urlsToCache = [
-    '/',
-    '/index.html',
-    '/app.js',
-    '/manifest.json'
+    './',
+    './index.html',
+    './app.js',
+    './manifest.json',
+    './android-chrome-192x192.png',
+    './android-chrome-512x512.png'
 ];
 
 self.addEventListener('install', event => {

@@ -2,34 +2,26 @@
     "name": "LaTeX Converter",
     "short_name": "LaTeXConv",
     "description": "Convert mathematical text to LaTeX format",
-    "start_url": "/",
+    "start_url": "./",
     "display": "standalone",
     "background_color": "#1976d2",
     "theme_color": "#1976d2",
     "orientation": "portrait",
-    "scope": "/",
+    "scope": "./",
     "lang": "en",
     "categories": ["utilities", "productivity"],
     "icons": [
         {
-            "src": "icon-192.png",
+            "src": "./android-chrome-192x192.png",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "any maskable"
         },
         {
-            "src": "icon-512.png",
-            "sizes": "512x512", 
+            "src": "./android-chrome-512x512.png",
+            "sizes": "512x512",
             "type": "image/png",
             "purpose": "any maskable"
-        }
-    ],
-    "screenshots": [
-        {
-            "src": "https://via.placeholder.com/640x320/1976d2/ffffff?text=LaTeX+Converter",
-            "sizes": "640x320",
-            "type": "image/png",
-            "form_factor": "wide"
         }
     ]
 }
